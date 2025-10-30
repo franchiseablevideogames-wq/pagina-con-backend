@@ -1,0 +1,2 @@
+import { getAll } from '@/lib/db'
+export async function POST(req){const form=await req.formData();const item=form.get('item')||'LIRYGAMES Prototype';const data=await getAll();const email=data.site?.paypalEmail||'orquideasplaces@gmail.com';const url=new URL('https://www.paypal.com/cgi-bin/webscr');url.searchParams.set('cmd','_xclick');url.searchParams.set('business',email);url.searchParams.set('item_name',`LIRYGAMES Prototype: ${item}`);url.searchParams.set('amount','5.00');url.searchParams.set('currency_code','USD');return Response.redirect(url.toString(),302)}

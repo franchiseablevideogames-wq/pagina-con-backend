@@ -1,0 +1,56 @@
+{
+  "site": {
+    "investorEmail": "franchiseablevideogames@gmail.com",
+    "paypalEmail": "orquideasplaces@gmail.com",
+    "enableSales": false,
+    "heroTitle": "Prototipos jugables creados con IA.",
+    "heroSubtitle": "De la idea al vertical slice con agentes de código y motores modernos."
+  },
+  "prototypes": [
+    {
+      "key": "inflabots",
+      "title": "Inflabots Arena",
+      "tag": "Multiplayer • Arcade • Obstáculos",
+      "blurb": "Carreras caóticas en arenas inflables.",
+      "status": "En prototipo IA",
+      "a": "#22c55e",
+      "b": "#16a34a"
+    },
+    {
+      "key": "batalla",
+      "title": "La Batalla del Dinero",
+      "tag": "Educativo • Minijuegos • Finanzas",
+      "blurb": "Presupuesto, ahorro e inversión.",
+      "status": "En prototipo IA",
+      "a": "#10b981",
+      "b": "#065f46"
+    },
+    {
+      "key": "skill",
+      "title": "Skill Arena",
+      "tag": "eSports • Competitivo • HUD",
+      "blurb": "Un mapa, alta intensidad.",
+      "status": "Vertical slice (WIP)",
+      "a": "#f59e0b",
+      "b": "#b45309"
+    },
+    {
+      "key": "cryto",
+      "title": "CRYTO TITANS",
+      "tag": "Aventura • Economía • Quests",
+      "blurb": "Explora mundos cripto y comercia.",
+      "status": "Demo narrativa (WIP)",
+      "a": "#06b6d4",
+      "b": "#0e7490"
+    },
+    {
+      "key": "penta",
+      "title": "PENTABALL",
+      "tag": "Deportes • Física",
+      "blurb": "Terrenos que se regeneran en tiempo real.",
+      "status": "Prototipo físico (WIP)",
+      "a": "#a78bfa",
+      "b": "#6d28d9"
+    }
+  ]
+}
